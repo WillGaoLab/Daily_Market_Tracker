@@ -123,9 +123,9 @@ streamlit run app.py
 ## Automation and deployment
 
 This repository mirrors canonical outputs from `PeidongGao/Daily_Market_Tracker`.
-The shared Cloudflare Worker checks the canonical collector at 16:20
+The shared Cloudflare Worker checks the canonical collector at 20:10
 America/New_York, dispatches this repository's `mirror_market.yml` once source
-outputs are ready, and verifies matching daily rows and PNG/SVG files at 16:30.
+outputs are ready, and verifies matching daily rows and PNG/SVG files at 20:20.
 The mirror's native schedule remains a delayed recovery fallback; the legacy
 `daily_market.yml` collector is manual-only.
 
